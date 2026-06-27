@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Generated data and model weights (large)
+data/reviews.csv
+models/
+
+# Streamlit cache
+.streamlit/
